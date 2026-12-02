@@ -1,0 +1,19 @@
+# Dependencies and build output
+node_modules/
+dist/
+
+# Local operating system files
+.DS_Store
+
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+*.local
+
+# Local databases and user data
+*.db
+*.sqlite
+*.sqlite3
+data/
+uploads/
